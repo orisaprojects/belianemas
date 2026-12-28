@@ -81,12 +81,12 @@ $$('.completed-project .project-title-row h2').forEach(heading => {
 });
 function openCurrentProject(button) {
  const photo = $('img',button);
- const {client,photoAlt,projectRef,contractValue} = button.dataset;
+ const {client,photoAlt,contractValue} = button.dataset;
  const heading = $('strong',button).textContent;
  const location = $('.project-location',button).textContent;
- const note = projectRef === 'AWBR' ? '<figcaption>Illustrative photo from the BES archive</figcaption>' : '';
+
  openDialog(`<div class="current-project-layout">
-  <figure><img src="${policyText(photo.src)}" alt="${policyText(photoAlt)}">${note}</figure>
+  <figure><img src="${policyText(photo.src)}" alt="${policyText(photoAlt)}"></figure>
   <div class="dialog-inner current-project-info">
    <span class="section-tag">ONGOING PROJECT</span>
    <h2 id="current-project-title">${policyText(heading)}</h2>

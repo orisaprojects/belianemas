@@ -1518,3 +1518,26 @@ body:has(.csr-albums,.bes-moments,.bes-project-gallery) .elementor-lightbox.dial
   @starting-style{.mobile-menu:not([hidden]){opacity:0;transform:translateY(-12px)}}
  }
 }
+
+/* Keep the roofline below the copy even when wide screens scale up the photo. */
+#legacy {
+ display:grid;
+ grid-template-columns:minmax(0,1fr);
+ grid-template-rows:auto auto;
+ align-content:space-between;
+ row-gap:clamp(40px,4vw,76px);
+}
+#legacy .legacy-content {grid-row:1}
+#legacy > img {position:relative;grid-row:2;margin:0;align-self:end}
+
+@media (max-width:990px) {
+ footer.site-footer .footer-bottom {flex-direction:column!important;align-items:flex-start!important;gap:14px!important}
+ footer.site-footer .footer-bottom>div.e-con.elementor-element:has(.back-top) {width:100%!important;gap:16px!important}
+ footer.site-footer .footer-bottom>div.e-con.elementor-element:has(.back-top)>.elementor-widget:has(.back-top) {margin-left:auto!important}
+}
+@media (max-width:480px) {
+ footer.site-footer .footer-bottom {position:relative;gap:14px!important}
+ footer.site-footer .footer-bottom>div:first-child {max-width:calc(100% - 96px)}
+ footer.site-footer .footer-bottom>div.e-con.elementor-element:has(.back-top) {position:static!important;display:flex!important;justify-content:space-between!important;gap:6px!important;grid-column:1/-1}
+ footer.site-footer .footer-bottom>div.e-con.elementor-element:has(.back-top)>.elementor-widget:has(.back-top) {position:absolute!important;right:0;top:23px;width:auto!important}
+}
