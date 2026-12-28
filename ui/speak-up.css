@@ -70,6 +70,4 @@ body:has(.wb-layout) .desktop-nav .nav-dropdown > a::after {right:0;background:v
 
 /* Existing procedure links. */
 .policy-document .wb-link {color:#be130e;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;overflow-wrap:anywhere}
-.policy-hero-inner .wb-policy-action {display:inline-flex;align-items:center;gap:12px;margin-top:23px;padding:14px 22px;min-height:50px;background:var(--red);color:#fff;border-radius:4px;font-size:14px;font-weight:600}
-.wb-policy-action::after {content:"↗";font:600 21px/1 Arial,sans-serif}
-.wb-policy-action:hover {background:#bf100c;color:white}
+.policy-hero-inner .wb-policy-action {margin-top:23px}
