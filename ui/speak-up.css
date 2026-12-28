@@ -1,0 +1,75 @@
+/* Contact supplies the page grid, headings, buttons and field sizing. */
+body:has(.wb-layout) .desktop-nav .nav-dropdown > a::after {right:0;background:var(--red)}
+.wb-layout {
+  grid-template-columns: minmax(0,.8fr) minmax(0,1fr);
+  grid-template-rows: auto 1fr;
+  row-gap: 32px;
+  padding-bottom: clamp(40px,5vw,70px);
+  align-items: start;
+}
+.wb-channel .btn {grid-column:1/-1;justify-self:start}
+.wb-layout .wb-channel {row-gap:16px}
+.wb-channel > #wb-whatsapp {margin:0}
+#wb-whatsapp-note {display:flex;gap:4px;margin:6px 0 0;font-size:11px;line-height:1.6}
+#wb-whatsapp-note > span {color:var(--red);font-weight:700;font-size:14px;line-height:1.4}
+.wb-guide {color:var(--muted);font-size:12px;line-height:1.8}
+.wb-guide section {border-top:1px solid var(--line);padding-top:20px}
+.wb-guide section + section {margin-top:24px}
+.wb-guide h2 {margin:0 0 12px;color:var(--ink);font-size:20px;font-weight:600;line-height:1.3;letter-spacing:-.035em}
+.wb-guide :is(p,ol,ul) {margin:0}
+.wb-protection {background:#f6f6f6;padding:clamp(36px,4vw,60px) 0}
+.wb-protection .shell {display:grid;grid-template-columns:1fr 2fr;gap:6%;align-items:start}
+.wb-protection h2 {font-size:28px;line-height:1.3;font-weight:600;letter-spacing:-.035em;margin:0}
+.wb-protection p {margin:0;color:var(--muted);font-size:12px;line-height:1.8}
+.wb-protection p + p {margin-top:14px}
+.wb-guide :is(ul,ol) {padding-left:1.4em}
+.wb-guide li {padding-left:4px}
+.wb-guide li + li {margin-top:4px}
+.wb-guide li::marker {color:var(--red);font-weight:600}
+.wb-protection a {color:var(--ink);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.wb-guide .text-link {color:var(--ink);font-size:12px;font-weight:600;gap:8px;margin-top:12px}
+.wb-guide .text-link .site-arrow {width:15px;height:15px}
+:is(.wb-guide,.wb-protection) a:is(:hover,:focus-visible) {color:var(--red)}
+
+#wb-report {grid-column:2;grid-row:1/3;min-width:0;scroll-margin-top:110px}
+#wb-report .field {min-width:0}
+.wb-upload label {display:block;font-size:10px;font-weight:500;margin-bottom:6px}
+.wb-evidence input {height:44px}
+.wb-file-info {display:flex;gap:4px 8px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#wb-file {display:block;min-width:0;padding:5px;color:var(--muted);font-size:11px;text-overflow:ellipsis;cursor:pointer}
+#wb-file::file-selector-button {border:0;border-radius:3px;margin-right:8px;padding:0 10px;height:32px;background:var(--ink);color:white;font:inherit;font-weight:600;cursor:pointer}
+#wb-remove {background:none;border:0;color:var(--ink);font-size:11px;text-decoration:underline;text-underline-offset:3px;padding:0;cursor:pointer}
+.wb-upload p {font-size:11px;color:var(--muted);line-height:1.55;margin:6px 0 0}
+#wb-file-error:empty {display:none}
+#wb-file-error,#wb-remove:hover {color:#b00}
+#wb-file[aria-invalid="true"] {border-color:#b00}
+#wb-report select {
+  appearance:none;
+  padding-right:48px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23171717' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 18px center;
+  background-size:12px 8px;
+}
+#wb-report #wb-note {color:var(--muted);font-size:11px;line-height:1.65;margin:-8px 0 20px}
+#wb-report .form-status {border-color:var(--red)}
+#wb-report [data-state=success] {border-color:#187346}
+.wb-layout :focus-visible,.wb-policy-action:focus-visible {outline:2px solid var(--ink);outline-offset:3px}
+@media (min-width:761px) and (max-width:970px) {
+  #wb-report .form-row {grid-template-columns:1fr;gap:0}
+}
+@media (max-width:760px) {
+  .wb-protection .shell {grid-template-columns:1fr;gap:16px}
+  .wb-protection h2 {font-size:25px}
+  .wb-upload label {font-size:9px}
+  .wb-guide {margin-top:35px}
+  #wb-report :is(input:not([type=file]),textarea):focus {font-size:16px}
+  #wb-report :is(input,textarea)::placeholder {font-size:11px}
+  #wb-report select {padding-right:32px;background-position:right 12px center}
+}
+
+/* Existing procedure links. */
+.policy-document .wb-link {color:#be130e;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.policy-hero-inner .wb-policy-action {display:inline-flex;align-items:center;gap:12px;margin-top:23px;padding:14px 22px;min-height:50px;background:var(--red);color:#fff;border-radius:4px;font-size:14px;font-weight:600}
+.wb-policy-action::after {content:"↗";font:600 21px/1 Arial,sans-serif}
+.wb-policy-action:hover {background:#bf100c;color:white}
