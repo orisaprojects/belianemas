@@ -10,8 +10,9 @@
   box-shadow: none;
 }
 .contact-form[data-enquiry-state="sending"] .btn[type="submit"] {
-  background: var(--red);
-  border-color: var(--red);
+  color: #000;
+  background: #f00;
+  border-color: #f00;
 }
 .contact-form[data-enquiry-state="success"] .btn[type="submit"] {
   background: #187346;
@@ -22,8 +23,8 @@
   width: 16px;
   height: 16px;
   flex: 0 0 16px;
-  border: 2px solid #ffffff60;
-  border-top-color: #fff;
+  border: 2px solid #00000060;
+  border-top-color: currentColor;
   border-radius: 50%;
   animation: bes-enquiry-spin .75s linear infinite;
 }
