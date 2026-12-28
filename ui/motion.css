@@ -802,9 +802,7 @@ main{flex:1 0 auto}
 .site-footer{flex:none;margin-bottom:0;padding-bottom:0}
 
 /* Homepage hero actions. */
-.hero-actions>.btn-red{justify-content:space-between;min-width:160px;gap:20px;padding-left:18px;padding-right:8px;background:var(--red);border-color:var(--red);color:#111}
-.hero-actions>.btn-red{transition:none}
-.hero-actions>.btn-red:hover{transform:none;box-shadow:none;background:var(--red)}
+.hero-actions>.btn-red{justify-content:space-between;min-width:160px;gap:20px;padding-left:18px;padding-right:8px;color:#111}
 .hero-actions>.btn-red:focus-visible{background:#c90000;border-color:#c90000;color:#111}
 .hero-actions>.btn-red>.site-arrow{background:#111}
 .hero-actions>.btn-red>.site-arrow{position:static;margin:0;flex:none}
@@ -847,10 +845,8 @@ main{flex:1 0 auto}
 .header-contact{justify-content:center;min-width:180px;gap:14px}
 .header-contact>.site-arrow{position:static;transform:none;flex:none}
 @media (hover:hover) and (prefers-reduced-motion:no-preference) {
-  .header-contact>.site-arrow,
   .project-carousel .project-action>.site-arrow,
   .project-carousel-footer>.text-link>.site-arrow {transition:transform .22s ease-out}
-  .header-contact:hover>.site-arrow,
   .project-carousel .project-card:hover .project-action>.site-arrow,
   .project-carousel-footer>.text-link:hover>.site-arrow {transform:translate(3px,-3px)}
 }
@@ -907,8 +903,8 @@ main{flex:1 0 auto}
 }
 
 /* Contact form submit button. */
-.contact-form .btn[type="submit"]{justify-content:center;text-align:center;background:var(--red);border-color:var(--red);color:#111}
-.contact-form .btn[type="submit"]:hover:not(:disabled),.contact-form .btn[type="submit"]:focus-visible:not(:disabled){background:var(--red);border-color:var(--red);color:#111}
+.contact-form .btn[type="submit"]{justify-content:center;text-align:center;color:#111}
+.contact-form .btn[type="submit"]:focus-visible:not(:disabled){outline:2px solid var(--ink);outline-offset:3px}
 .contact-form .btn[type="submit"]:disabled{background:#111;border-color:#111;color:#fff;opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}
 
 /* Certificate previews */
@@ -1050,8 +1046,7 @@ main:has(.projects-tabs) .policy-hero-inner>p {text-wrap:balance}
   main:has(.projects-tabs) .policy-hero-plain h1 {font-size:9.4vw}
 }
 .job-detail .job-contact,.careers-contact .btn{color:#fff;text-decoration:none;font-size:12px}
-.job-detail .job-contact{margin-top:18px;transition:none}
-.job-detail .job-contact:hover{transform:none;box-shadow:none;background:var(--red)}
+.job-detail .job-contact{margin-top:18px}
 .site-footer .footer-grid .eyebrow{color:#ff0000;font-size:12px;font-weight:700;letter-spacing:.06em}
 .site-footer .footer-grid p{color:#dedede;font-size:13px}
 .site-footer .footer-grid a:not(.brand){color:#999;font-size:13px;transition:color .2s ease}
